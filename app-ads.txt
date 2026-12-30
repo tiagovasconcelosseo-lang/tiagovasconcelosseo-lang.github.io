@@ -161,3 +161,9 @@ xandr.com, 17779, RESELLER
 xandr.com, 7353, RESELLER
 zetaglobal.net, 525, RESELLER
 zmaticoo.com, 5135195, RESELLER
+monetrix.ai, 10761, RESELLER
+playdigo.com, 1965, RESELLER
+smaato.com, 1100059345, RESELLER, 07bcf65f187117b4
+start.io, 131192070, RESELLER
+undertone.com, 4325, RESELLER
+unity.com, 171000401, DIRECT, 96cabb5fbdde37a7
